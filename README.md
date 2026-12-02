@@ -10,6 +10,14 @@ Sistema de visión artificial ejecutado en el borde (*Edge AI*) sobre **Raspberr
 
 ---
 
+## 🗂️ Dataset Publicado (Banco de Imágenes)
+
+El banco de imágenes utilizado para entrenar y validar el modelo de visión artificial es de acceso abierto y se encuentra publicado en **Mendeley Data**:
+
+* 🔗 **Acceso al dataset:** [Banco de imágenes de hormigas cortadoras en viñedos - Mendeley Data](https://data.mendeley.com/datasets/b243r463d2/1)
+
+---
+
 ## 🛠️ Flujo de Trabajo y Scripts del Repositorio
 
 El proyecto cubre todo el ciclo de vida del dato, desde el entrenamiento hasta la generación del mapa de prescripción/detección:
